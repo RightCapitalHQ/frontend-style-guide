@@ -14,7 +14,7 @@
     "@types/react": "19.2.17",
     "concurrently": "10.0.3",
     "eslint": "catalog:",
-    "eslint-config-prettier": "10.1.8",
+    "eslint-config-prettier": "10.1.9",
     "execa": "9.6.1",
     "jest-diff": "30.4.1",
     "prettier": "catalog:",
